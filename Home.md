@@ -6,3 +6,11 @@ Une mesure contient donc :
 * une valeur,
 * un écart-type,
 * un taux d'erreur
+
+## Passage en auto-connect pour la connexion wifi
+
+Les identifiants wifi ne sont plus codés en dur dans le code.
+
+## Standardisation de l'affichage LED
+
+Une seule fonction pour l'affichage LED (ajout d'une surbrillance à chaque mesure).
