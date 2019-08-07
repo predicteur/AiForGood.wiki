@@ -21,4 +21,4 @@ Page stockée dans le SPIFFS, mise à jour dynamique des valeurs de mesure, docu
 
 ## Structuration du code
 
-Utilisation systématique de constantes pour les valeurs nuémriques, découpage en plusieurs fichiers.
+Utilisation systématique de constantes pour les valeurs numériques, découpage en plusieurs fichiers.
