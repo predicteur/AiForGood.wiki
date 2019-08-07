@@ -14,3 +14,11 @@ Les identifiants wifi ne sont plus codés en dur dans le code.
 ## Standardisation de l'affichage LED
 
 Une seule fonction pour l'affichage LED (ajout d'une surbrillance à chaque mesure).
+
+## Page web dynamique
+
+Page stockée dans le SPIFFS, mise à jour des valeurs de mesure, documentation du ressenti.
+
+## Structuration du code
+
+Utilisation systématique de constantes pour les valeurs nuémriques, découpage en plusieurs fichiers.
