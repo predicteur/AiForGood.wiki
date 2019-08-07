@@ -17,7 +17,7 @@ Une seule fonction pour l'affichage LED (ajout d'une surbrillance à chaque mesu
 
 ## Page web dynamique
 
-Page stockée dans le SPIFFS, mise à jour des valeurs de mesure, documentation du ressenti.
+Page stockée dans le SPIFFS, mise à jour dynamique des valeurs de mesure, documentation du ressenti.
 
 ## Structuration du code
 
